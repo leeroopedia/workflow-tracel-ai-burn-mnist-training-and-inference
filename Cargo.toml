@@ -1,0 +1,29 @@
+[package]
+name = "burn-mnist"
+version = "0.1.0"
+edition = "2021"
+description = "End-to-end MNIST training and inference with the Burn deep learning framework"
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+keywords = ["deep-learning", "mnist", "burn", "training", "inference"]
+categories = ["science"]
+
+[features]
+default = ["wgpu"]
+wgpu = ["burn/webgpu", "burn/default", "burn/vulkan"]
+ndarray = ["burn/ndarray"]
+tch-cpu = ["burn/tch"]
+tch-gpu = ["burn/tch"]
+
+[dependencies]
+burn = { version = "0.16", features = ["train", "vision"] }
+log = "0.4"
+serde = { version = "1", features = ["std", "derive"] }
+
+[[example]]
+name = "train"
+path = "examples/train.rs"
+
+[[example]]
+name = "infer"
+path = "examples/infer.rs"

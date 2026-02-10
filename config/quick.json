@@ -1,0 +1,18 @@
+{
+    "model": {
+        "num_classes": 10,
+        "hidden_size": 256,
+        "dropout": 0.3
+    },
+    "optimizer": {
+        "beta_1": 0.9,
+        "beta_2": 0.999,
+        "epsilon": 1e-5,
+        "weight_decay": null
+    },
+    "num_epochs": 2,
+    "batch_size": 128,
+    "num_workers": 4,
+    "seed": 42,
+    "learning_rate": 5e-4
+}
